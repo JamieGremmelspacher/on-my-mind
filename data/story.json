@@ -51,7 +51,7 @@
 	{
 		"id": "smxg67r32",
 		"titel": "my iPad",
-		"text": "My iPad shows the videos I watched.\n\nThe long ones probably mean more – I clicked on them on purpose. But the shorts say what the algorithm thinks I am.",
+		"text": "My iPad shows the videos I watched.\n\nThe long ones probably mean more – I clicked on them on purpose, maybe on the train to uni or in bed on a Sunday. But the shorts say what the algorithm thinks I am.",
 		"platzhalter": false,
 		"szene": "tablet",
 		"wunsch": ""
@@ -59,7 +59,7 @@
 	{
 		"id": "s-tablet-shorts",
 		"titel": "my iPad",
-		"text": "And these are the shorts and reels. Nobody searches for them, the feed picks them for me – so they say the most about who the algorithm thinks I am: couple comedy, mom life and cats. About 31,400 of them this year, a third more than the year before.",
+		"text": "And these are the shorts and reels. Nobody searches for them, the feed picks them for me – so they say the most about who the algorithm thinks I am: couple comedy, mom life and cats. About 31,400 of them this year, a third more than the year before. Probably a lot of them in the five minutes that were supposed to be a short break.",
 		"platzhalter": false,
 		"szene": "tablet-shorts",
 		"wunsch": ""
@@ -76,7 +76,7 @@
 	{
 		"id": "s4",
 		"titel": "my iPod",
-		"text": "This is the music that kept me company over the year.",
+		"text": "This is the music that kept me company over the year – probably mostly through headphones, on the way somewhere.",
 		"platzhalter": false,
 		"szene": "ipod"
 	},
@@ -100,14 +100,14 @@
 	{
 		"id": "s3",
 		"titel": "my notebook",
-		"text": "My notebook brings music and videos together with my moods and analyses the moods and topics that come out of them.\n\nThis year I was stirred up most of the time (20 of 53 weeks). The year before I was mostly driven (27 weeks).",
+		"text": "My notebook brings music and videos together with my moods and analyses the moods and topics that come out of them.\n\nThis year I was stirred up most of the time (20 of 53 weeks) – maybe because so much was going on at once: uni, deadlines, everything else. The year before I was mostly driven (27 weeks).",
 		"platzhalter": false,
 		"szene": "journal"
 	},
 	{
 		"id": "s-journal-fazit",
 		"titel": "my notebook",
-		"text": "Less searching, more scrolling: I typed 89 % fewer YouTube searches but watched a third more shorts. And I listened to less music – about 700 instead of 1,100 hours.",
+		"text": "Less searching, more scrolling: I typed 89 % fewer YouTube searches but watched a third more shorts. Maybe I simply asked other places for answers, or maybe I just let the feed decide. And I listened to less music – about 700 instead of 1,100 hours.",
 		"platzhalter": false,
 		"szene": "journal-fazit",
 		"wunsch": ""
@@ -124,7 +124,7 @@
 	{
 		"id": "s6",
 		"titel": "my nights",
-		"text": "The mug shows how often I consumed media at night over the months.",
+		"text": "The mug shows how often I consumed media at night over the months. My guess: the fuller the mug, the closer the next deadline.",
 		"platzhalter": false,
 		"szene": "tasse"
 	},
@@ -132,7 +132,7 @@
 		"id": "s-naechte",
 		"szene": "naechte",
 		"titel": "my late night peaks",
-		"text": "My latest nights were in February and July 2026, with about 5 hours of music after midnight each. The year before I stayed up even longer: up to 8 hours a month in December 2024 and August 2025. All in all: 17 hours after midnight this year, 48 the year before.",
+		"text": "My latest nights were in February and July 2026, with about 5 hours of music after midnight each – probably not a coincidence, that's exactly when exams were. The year before I stayed up even longer: up to 8 hours a month in December 2024 and August 2025, maybe holidays and summer nights rather than studying. All in all: 17 hours after midnight this year, 48 the year before. Maybe I'm getting older.",
 		"platzhalter": false,
 		"wunsch": ""
 	},
@@ -148,7 +148,7 @@
 	{
 		"id": "s7",
 		"titel": "my topics this year",
-		"text": "Lots of topics kept me busy this year. But nothing stays the same. Topics come and go like the rain on the window.\n\nThe bigger the circle, the more I consumed it.",
+		"text": "Lots of topics kept me busy this year. But nothing stays the same. Topics come and go like the rain on the window – probably depending on how much time and energy I had left.\n\nThe bigger the circle, the more I consumed it.",
 		"platzhalter": false,
 		"szene": "themen-jetzt",
 		"wunsch": "Alle Themen und Unterthemen wie sie sich in den Monaten verstärkt und gelindert haben.",
@@ -157,7 +157,7 @@
 	{
 		"id": "smxg6zfwh",
 		"titel": "my topics last year",
-		"text": "And compared to last year, quite a bit has changed too.\n\nThe bigger the circle, the more I consumed it.",
+		"text": "And compared to last year, quite a bit has changed too. Maybe I changed, maybe the algorithm did – probably both.\n\nThe bigger the circle, the more I consumed it.",
 		"platzhalter": false,
 		"szene": "themen-vorjahr",
 		"wunsch": "Alle Themen und Unterthemen wie sie sich in den Monaten letztes Jahr verstärkt und gelindert haben.",
@@ -175,7 +175,7 @@
 	{
 		"id": "smxg8bicq",
 		"titel": "my media consumption",
-		"text": "It's also interesting to see when I consumed how much media.\n\nThe most music I've consumed in January 2026: 90 hours.\n\nThe most long videos I've watched in July 2026: 687.\n\nThe most shorts & reels in July 2026: 4,511.",
+		"text": "It's also interesting to see when I consumed how much media.\n\nThe most music: January 2026, 90 hours – probably my exam soundtrack.\n\nThe most long videos: July 2026, 687. Exam season again, so I'm guessing a lot of it was procrastination.",
 		"platzhalter": false,
 		"szene": "konsum",
 		"wunsch": "Wie viel hab ich über die gesamten 24 Monate konsumiert Diagramm oder so.",
@@ -201,7 +201,7 @@
 	{
 		"id": "smxg8h40y",
 		"titel": "my top topics this year and last year",
-		"text": "Comedy is at the top in both years – this year about a third more often. Couples more than doubled, vlogs moved up too, and gaming jumped from almost nothing into the top ten.\n\nMy Instagram likes and saves count in with the shorts & reels.",
+		"text": "Couples videos jumped from 56 to 382 – maybe I was looking for something cozy. Video essays, last year's favourite, dropped to second, and gaming came out of nowhere.",
 		"platzhalter": false,
 		"szene": "top-themen",
 		"wunsch": "YouTube Instagram Themen am meisten, erst dieses und dann letztes Jahr.",
@@ -235,7 +235,7 @@
 	{
 		"id": "smxg8i592",
 		"titel": "my top youtube channels this year and last year",
-		"text": "My top channels this year were mostly couples and comedy: Uyen Ninh, Jay & Sharon, Sofi Manassyan, Marco Strecker, Plankton. The year before it was video essays and documentaries – 2 Bored Guys, Simplicissimus, PosiTVty.",
+		"text": "My top channels this year were mostly couples and comedy: Uyen Ninh, Jay & Sharon, Sofi Manassyan, Marco Strecker, Plankton. The year before it was video essays and documentaries – 2 Bored Guys, Simplicissimus, PosiTVty. Maybe I had less energy left for 40-minute essays this year and wanted something light instead.",
 		"platzhalter": false,
 		"szene": "top-kanaele",
 		"wunsch": ""
@@ -268,7 +268,7 @@
 	{
 		"id": "smxg8kfxp",
 		"titel": "my top music genres this year and last year",
-		"text": "I listened a lot less this year: around 700 instead of 1,100 hours. The top stayed almost the same – indie pop, indie rock, pop and alternative rock just swap places.",
+		"text": "I listened a lot less this year: around 700 instead of 1,100 hours – maybe there was simply less quiet time to fill. The top stayed almost the same – indie pop, indie rock, pop and alternative rock just swap places.",
 		"platzhalter": false,
 		"szene": "top-genres",
 		"wunsch": ""
@@ -301,7 +301,7 @@
 	{
 		"id": "smxg8msna",
 		"titel": "my top artists this year and last year",
-		"text": "Tame Impala is my number one this year. Last year K.I.Z and WILLOW were way ahead – this year I listened to them only about a quarter to a third as much.",
+		"text": "Tame Impala is my number one this year – maybe the new album, maybe just the right mood. Last year K.I.Z and WILLOW were way ahead – this year I listened to them only about a quarter to a third as much. Probably I just listened them out.",
 		"platzhalter": false,
 		"szene": "top-artists",
 		"wunsch": ""
@@ -334,7 +334,7 @@
 	{
 		"id": "s8",
 		"titel": "",
-		"text": "Twelve months, one scroll: this is everything that passed by my window, month by month.",
+		"text": "Twelve months, one scroll: this is everything that passed by my window, month by month – the seasons rushing by with it.",
 		"platzhalter": false,
 		"szene": "zug-themen",
 		"wunsch": "3 Sekunden pro Monat, nur Themen",
@@ -343,7 +343,7 @@
 	{
 		"id": "smxg8pewe",
 		"titel": "",
-		"text": "And this is what was playing. Every month had its own soundtrack.",
+		"text": "And this is what was playing. Every month had its own soundtrack, probably matching whatever was going on at the time.",
 		"platzhalter": false,
 		"szene": "zug-musik",
 		"wunsch": "3 Sekunden pro Monat, nur Musik.",
