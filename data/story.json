@@ -16,6 +16,15 @@
 		"szene": "titel"
 	},
 	{
+		"id": "pause-s1",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
 		"id": "s1",
 		"titel": "on my mind",
 		"text": "“on my mind” is my fairly personal attempt to analyse what was on my mind over the last 12 months, using only data. Still, I want it to feel warm and human, cozy yet sentimental at times. That’s why I chose the lofi aesthetic.",
