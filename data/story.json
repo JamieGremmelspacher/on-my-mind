@@ -1,0 +1,386 @@
+[
+	{
+		"id": "smxf9dflm",
+		"titel": "new step",
+		"text": "",
+		"platzhalter": true,
+		"szene": "pur",
+		"wunsch": "nur die Szene, ohne Schrift oder alles\n",
+		"umgesetzt": "nur die Szene, ohne Schrift oder alles\n"
+	},
+	{
+		"id": "smxf5tr7v",
+		"titel": "me and the algorithm",
+		"text": "There's a lot that keeps a person busy over the course of a year. Of course, that shows in the media we consume every day, everywhere, on our phones, tablets and laptops. What does that say about a person? How closely is this data tied to my personality? Who does the algorithm think I am? Am I my algorithm, or does the algorithm end up shaping me more than the other way round?\n\nIf we're honest, we love this kind of analysis. We look forward to our Spotify Wrapped every year, even if parts of it are always embarrassing. And still, in the end we share at least some of it in our Instagram story, while trying our best to hide the secret, embarrassing music tastes or Bibi Blocksberg audiobooks that don't fit how we like to present ourselves. Spotify Wrapped and similar formats are a lot like the old “test yourself” personality quizzes from the magazines we used to love. Which Pokémon fits me best? Which Disney princess am I? What's my Hogwarts house? Which sandwich filling am I?\nWe love this playful kind of self-discovery.",
+		"platzhalter": false,
+		"szene": "titel"
+	},
+	{
+		"id": "s1",
+		"titel": "on my mind",
+		"text": "“on my mind” is my fairly personal attempt to analyse what was on my mind over the last 12 months, using only data. Still, I want it to feel warm and human, cozy yet sentimental at times. That’s why I chose the lofi aesthetic.",
+		"platzhalter": false,
+		"szene": "titel"
+	},
+	{
+		"id": "s2",
+		"titel": "what do I carry around?",
+		"text": "I carry my bag around the way I carry my thoughts, everything that moves me and keeps me busy: to uni, to the café, on holiday and back home, just everywhere. It goes with me through the world around me, the world that influences and changes me. It, too, looks different in summer light and swaps buttons and charms over the year.",
+		"platzhalter": false,
+		"szene": "titel",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-smxg67r32",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg67r32",
+		"titel": "my iPad",
+		"text": "My iPad shows the videos I watched.\n\nThe long ones probably mean more – I clicked on them on purpose. But the shorts say what the algorithm thinks I am.",
+		"platzhalter": false,
+		"szene": "tablet",
+		"wunsch": ""
+	},
+	{
+		"id": "s-tablet-shorts",
+		"titel": "my iPad",
+		"text": "And these are the shorts and reels. Nobody searches for them, the feed picks them for me – so they say the most about who the algorithm thinks I am: couple comedy, mom life and cats. About 31,400 of them this year, a third more than the year before.",
+		"platzhalter": false,
+		"szene": "tablet-shorts",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-s4",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "s4",
+		"titel": "my iPod",
+		"text": "This is the music that kept me company over the year.",
+		"platzhalter": false,
+		"szene": "ipod"
+	},
+	{
+		"id": "s-ipod-torte",
+		"titel": "",
+		"text": "And here, have a pie (chart).",
+		"platzhalter": false,
+		"szene": "ipod-torte",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-s3",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "s3",
+		"titel": "my notebook",
+		"text": "My notebook brings music and videos together with my moods and analyses the moods and topics that come out of them.\n\nThis year I was stirred up most of the time (20 of 53 weeks). The year before I was mostly driven (27 weeks).",
+		"platzhalter": false,
+		"szene": "journal"
+	},
+	{
+		"id": "s-journal-fazit",
+		"titel": "my notebook",
+		"text": "Less searching, more scrolling: I typed 89 % fewer YouTube searches but watched a third more shorts. And I listened to less music – about 700 instead of 1,100 hours.",
+		"platzhalter": false,
+		"szene": "journal-fazit",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-s6",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "s6",
+		"titel": "my nights",
+		"text": "The mug shows how often I consumed media at night over the months.",
+		"platzhalter": false,
+		"szene": "tasse"
+	},
+	{
+		"id": "s-naechte",
+		"szene": "naechte",
+		"titel": "my late night peaks",
+		"text": "My latest nights were in February and July 2026, with about 5 hours of music after midnight each. The year before I stayed up even longer: up to 8 hours a month in December 2024 and August 2025. All in all: 17 hours after midnight this year, 48 the year before.",
+		"platzhalter": false,
+		"wunsch": ""
+	},
+	{
+		"id": "pause-s7",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "s7",
+		"titel": "my topics this year",
+		"text": "Lots of topics kept me busy this year. But nothing stays the same. Topics come and go like the rain on the window.\n\nThe bigger the circle, the more I consumed it.",
+		"platzhalter": false,
+		"szene": "themen-jetzt",
+		"wunsch": "Alle Themen und Unterthemen wie sie sich in den Monaten verstärkt und gelindert haben.",
+		"umgesetzt": "Alle Themen und Unterthemen wie sie sich in den Monaten verstärkt und gelindert haben."
+	},
+	{
+		"id": "smxg6zfwh",
+		"titel": "my topics last year",
+		"text": "And compared to last year, quite a bit has changed too.\n\nThe bigger the circle, the more I consumed it.",
+		"platzhalter": false,
+		"szene": "themen-vorjahr",
+		"wunsch": "Alle Themen und Unterthemen wie sie sich in den Monaten letztes Jahr verstärkt und gelindert haben.",
+		"umgesetzt": "Alle Themen und Unterthemen wie sie sich in den Monaten letztes Jahr verstärkt und gelindert haben."
+	},
+	{
+		"id": "pause-smxg8bicq",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg8bicq",
+		"titel": "my media consumption",
+		"text": "It's also interesting to see when I consumed how much media.\n\nThe most music I've consumed in January 2026: 90 hours.\n\nThe most long videos I've watched in July 2026: 687.\n\nThe most shorts & reels in July 2026: 4,511.",
+		"platzhalter": false,
+		"szene": "konsum",
+		"wunsch": "Wie viel hab ich über die gesamten 24 Monate konsumiert Diagramm oder so.",
+		"umgesetzt": "Wie viel hab ich über die gesamten 24 Monate konsumiert Diagramm oder so."
+	},
+	{
+		"id": "s-konsum-ueber",
+		"titel": "",
+		"text": "Here you can see the last 12 months and the 12 months before that on top of each other.",
+		"platzhalter": false,
+		"szene": "konsum-ueber",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-smxg8h40y",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg8h40y",
+		"titel": "my top topics this year and last year",
+		"text": "Comedy is at the top in both years – this year about a third more often. Couples more than doubled, vlogs moved up too, and gaming jumped from almost nothing into the top ten.\n\nMy Instagram likes and saves count in with the shorts & reels.",
+		"platzhalter": false,
+		"szene": "top-themen",
+		"wunsch": "YouTube Instagram Themen am meisten, erst dieses und dann letztes Jahr.",
+		"umgesetzt": "YouTube Instagram Themen am meisten, erst dieses und dann letztes Jahr."
+	},
+	{
+		"id": "s-blasen-themen",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-themen",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-themen-vj",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-themen-vj",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-smxg8i592",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg8i592",
+		"titel": "my top youtube channels this year and last year",
+		"text": "My top channels this year were mostly couples and comedy: Uyen Ninh, Jay & Sharon, Sofi Manassyan, Marco Strecker, Plankton. The year before it was video essays and documentaries – 2 Bored Guys, Simplicissimus, PosiTVty.",
+		"platzhalter": false,
+		"szene": "top-kanaele",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-kanaele",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-kanaele",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-kanaele-vj",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-kanaele-vj",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-smxg8kfxp",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg8kfxp",
+		"titel": "my top music genres this year and last year",
+		"text": "I listened a lot less this year: around 700 instead of 1,100 hours. The top stayed almost the same – indie pop, indie rock, pop and alternative rock just swap places.",
+		"platzhalter": false,
+		"szene": "top-genres",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-genres",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-genres",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-genres-vj",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-genres-vj",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-smxg8msna",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg8msna",
+		"titel": "my top artists this year and last year",
+		"text": "Tame Impala is my number one this year. Last year K.I.Z and WILLOW were way ahead – this year I listened to them only about a quarter to a third as much.",
+		"platzhalter": false,
+		"szene": "top-artists",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-artists",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-artists",
+		"wunsch": ""
+	},
+	{
+		"id": "s-blasen-artists-vj",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "blasen-artists-vj",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-s8",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "s8",
+		"titel": "",
+		"text": "Twelve months in 36 seconds: this is everything that passed by my window, month by month.",
+		"platzhalter": false,
+		"szene": "zug-themen",
+		"wunsch": "3 Sekunden pro Monat, nur Themen",
+		"umgesetzt": "3 Sekunden pro Monat, nur Themen"
+	},
+	{
+		"id": "smxg8pewe",
+		"titel": "",
+		"text": "And this is what was playing. Every month had its own soundtrack.",
+		"platzhalter": false,
+		"szene": "zug-musik",
+		"wunsch": "3 Sekunden pro Monat, nur Musik.",
+		"umgesetzt": "3 Sekunden pro Monat, nur Musik."
+	},
+	{
+		"id": "s-zug-themen-vj",
+		"titel": "",
+		"text": "The same twelve months again – now with the year before blurred in the background. What's sharp is this year, what's blurry was on my mind a year earlier.",
+		"platzhalter": false,
+		"szene": "zug-themen-vj",
+		"wunsch": ""
+	},
+	{
+		"id": "s-zug-musik-vj",
+		"titel": "",
+		"text": "And the music, with last year's genres blurred behind it.",
+		"platzhalter": false,
+		"szene": "zug-musik-vj",
+		"wunsch": ""
+	},
+	{
+		"id": "pause-smxg8qc23",
+		"szene": "pur",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"wunsch": "Pause: eine Bildschirmlänge freie Sicht auf die Szene",
+		"umgesetzt": "Pause: eine Bildschirmlänge freie Sicht auf die Szene"
+	},
+	{
+		"id": "smxg8qc23",
+		"titel": "see you next year",
+		"text": "Thank you for joining me on this journey.\n\nWho knows what happens next year.",
+		"platzhalter": false,
+		"szene": "abschied",
+		"wunsch": "Animation wie ich aufstehe und meine Tasche nehme, Bildschirm wird Schwarz (Ausblende)",
+		"umgesetzt": "Animation wie ich aufstehe und meine Tasche nehme, Bildschirm wird Schwarz (Ausblende)"
+	},
+	{
+		"id": "smxg8sf34",
+		"titel": "",
+		"text": "",
+		"platzhalter": false,
+		"szene": "ende",
+		"wunsch": "zwei Links, einer rebelt Story Mode und einer zum Explorer Mode",
+		"umgesetzt": "zwei Links, einer rebelt Story Mode und einer zum Explorer Mode"
+	}
+]

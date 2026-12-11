@@ -1,0 +1,166 @@
+[
+	{
+		"id": "smxf9dflm",
+		"titel": "neuer schritt",
+		"text": "",
+		"platzhalter": true,
+		"szene": "pur",
+		"wunsch": "nur die Szene, ohne Schrift oder alles\n",
+		"umgesetzt": "nur die Szene, ohne Schrift oder alles\n"
+	},
+	{
+		"id": "smxf5tr7v",
+		"titel": "Ich und der Algorithmus",
+		"text": "Es gibt viel, was einen Menschen über das Jahr hinweg so beschäftigt. Natürlich spiegelt sich das auch in den Medien, die wir tagtäglich und überall auf unseren Smartphones, Tablets und Laptops konsumieren. Was sagt das über einen Menschen aus? Wie sehr hängen diese Daten mit meiner Persönlichkeit zusammen? Was denkt der Algorithmus, wer ich bin? Bin ich mein Algorithmus, oder formt der Algorithmus am Ende mehr mich als andersrum?\n\nWenn wir ehrlich zu uns sind, lieben wir doch solche Analysen, freuen uns doch jedes Jahr auf unser Spotify Wrapped, auch wenn uns Teile davon immer peinlich sind. Und doch teilen wir am Ende zumindest einen Teil davon in unserer Instagram-Story, auch wenn wir versuchen, unsere heimlichen, peinlichen Musikvorlieben oder Bibi-Blocksberg-Hörbücher, die nicht zu dem passen, wie wir uns nach außen gerne präsentieren, möglichst zu vertuschen. Spotify Wrapped und ähnliche Formate erinnern am Ende stark an die „Teste dich“-Persönlichkeitstests von früher, oder die aus den Zeitschriften, die wir früher so geliebt haben. Welches Pokémon passt am besten zu mir? Welche Disney-Prinzessin bin ich? Was ist mein Hogwartshaus? Welcher Sandwichbelag bin ich?\nWir lieben diese verspielte Art der Selbstfindung.",
+		"platzhalter": false,
+		"szene": "titel"
+	},
+	{
+		"id": "s1",
+		"titel": "on my mind",
+		"text": "Ein Jahr in Daten, von November 2025 bis Oktober 2026: was ich gehört, geschaut und gefühlt habe – und was davon in meinem Kopf hängen geblieben ist.",
+		"platzhalter": false,
+		"szene": "titel"
+	},
+	{
+		"id": "s2",
+		"titel": "Meine Tasche",
+		"text": "Meine Tasche schleppe ich mit, wie meine Gedanken, alles, was mich berührt und mich beschäftigt, in die Uni, ins Café, in den Urlaub und wieder nach Hause, einfach überall hin. Sie begleitet mich in der Welt, die mich umgibt, mich beeinflusst und verändert. Auch sie erscheint im Sommer in anderem Licht, wechselt Buttons und Anhänger über das Jahr.",
+		"platzhalter": false,
+		"szene": "titel",
+		"wunsch": ""
+	},
+	{
+		"id": "smxg64jfc",
+		"titel": "Alles, was ich mitschleppe",
+		"text": "So habe ich beschlossen, meinen Content anhand meines Tascheninhalts darzustellen.",
+		"platzhalter": false,
+		"szene": "titel",
+		"wunsch": ""
+	},
+	{
+		"id": "smxg67r32",
+		"titel": "Mein iPad",
+		"text": "Mein iPad zeigt die Videos und Shorts/Reels, die ich konsumiert habe.",
+		"platzhalter": false,
+		"szene": "tablet",
+		"wunsch": ""
+	},
+	{
+		"id": "s4",
+		"titel": "Mein iPod",
+		"text": "Hier ist die Musik dargestellt, die mich über das Jahr beschäftigt hat.",
+		"platzhalter": false,
+		"szene": "ipod"
+	},
+	{
+		"id": "s3",
+		"titel": "Mein Notizbuch",
+		"text": "Mein Notizbuch bringt Musik und Videos mit meinen Stimmungen zusammen und analysiert die Stimmung und Themen, die sich daraus ergeben.",
+		"platzhalter": false,
+		"szene": "journal"
+	},
+	{
+		"id": "s6",
+		"titel": "Meine Tasse",
+		"text": "Die Tasse steht dafür, wie oft ich die Medien über die Monate hinweg in der Nacht konsumiert habe.",
+		"platzhalter": false,
+		"szene": "tasse"
+	},
+	{
+		"id": "s7",
+		"titel": "Meine Themen dieses Jahr",
+		"text": "Viele Themen haben mich dieses Jahr beschäftigt. Doch nichts bleibt unverändert. Themen kommen und gehen wie der Regen am Fenster.",
+		"platzhalter": false,
+		"szene": "themen-jetzt",
+		"wunsch": "Alle Themen und Unterthemen wie sie sich in den Monaten verstärkt und gelindert haben.",
+		"umgesetzt": "Alle Themen und Unterthemen wie sie sich in den Monaten verstärkt und gelindert haben."
+	},
+	{
+		"id": "smxg6zfwh",
+		"titel": "Meine Themen letztes Jahr",
+		"text": "Und auch im Vergleich zum letzten Jahr hat sich einiges getan.",
+		"platzhalter": false,
+		"szene": "themen-vorjahr",
+		"wunsch": "Alle Themen und Unterthemen wie sie sich in den Monaten letztes Jahr verstärkt und gelindert haben.",
+		"umgesetzt": "Alle Themen und Unterthemen wie sie sich in den Monaten letztes Jahr verstärkt und gelindert haben."
+	},
+	{
+		"id": "smxg8bicq",
+		"titel": "Mein Medienkonsum",
+		"text": "Auch interessant ist, wann ich wie viele Medien konsumiert habe.",
+		"platzhalter": false,
+		"szene": "konsum",
+		"wunsch": "Wie viel hab ich über die gesamten 24 Monate konsumiert Diagramm oder so.",
+		"umgesetzt": "Wie viel hab ich über die gesamten 24 Monate konsumiert Diagramm oder so."
+	},
+	{
+		"id": "smxg8h40y",
+		"titel": "Meine Top-Themen dieses und letztes Jahr",
+		"text": "Ganz oben steht in beiden Jahren Comedy & Memes – dieses Jahr sogar mehr als doppelt so oft. Paare & Familie und Vlogs & Alltag sind dagegen richtig nach vorne gerutscht.\n\nVon Instagram habe ich nur Likes und Saves, aber keine Themen. Deshalb kommt hier alles von YouTube.",
+		"platzhalter": false,
+		"szene": "top-themen",
+		"wunsch": "YouTube Instagram Themen am meisten, erst dieses und dann letztes Jahr.",
+		"umgesetzt": "YouTube Instagram Themen am meisten, erst dieses und dann letztes Jahr."
+	},
+	{
+		"id": "smxg8i592",
+		"titel": "Meine Top-YouTube- und Instagram-Kanäle dieses und letztes Jahr",
+		"text": "",
+		"platzhalter": true,
+		"szene": "leer",
+		"wunsch": ""
+	},
+	{
+		"id": "smxg8kfxp",
+		"titel": "Meine Top-Musikgenres dieses und letztes Jahr",
+		"text": "Gehört habe ich dieses Jahr deutlich weniger: rund 700 statt 1.100 Stunden. Die Spitze ist trotzdem fast gleich geblieben – Indie Pop, Indie Rock, Pop und Alternative Rock tauschen nur die Plätze.",
+		"platzhalter": false,
+		"szene": "top-genres",
+		"wunsch": ""
+	},
+	{
+		"id": "smxg8msna",
+		"titel": "Meine Top-Artists dieses und letztes Jahr",
+		"text": "",
+		"platzhalter": true,
+		"szene": "leer",
+		"wunsch": ""
+	},
+	{
+		"id": "s8",
+		"titel": "Gedankenzug 12 Monate",
+		"text": "Zwölf Monate in 36 Sekunden: Das ist alles, was draußen an meinem Fenster vorbeigezogen ist, Monat für Monat.",
+		"platzhalter": false,
+		"szene": "zug-themen",
+		"wunsch": "3 Sekunden pro Monat, nur Themen",
+		"umgesetzt": "3 Sekunden pro Monat, nur Themen"
+	},
+	{
+		"id": "smxg8pewe",
+		"titel": "Musikzug 12 Monate",
+		"text": "Und das lief dazu. Jeder Monat hatte seinen eigenen Soundtrack.",
+		"platzhalter": false,
+		"szene": "zug-musik",
+		"wunsch": "3 Sekunden pro Monat, nur Musik.",
+		"umgesetzt": "3 Sekunden pro Monat, nur Musik."
+	},
+	{
+		"id": "smxg8qc23",
+		"titel": "Bis nächstes Jahr",
+		"text": "Mal schauen, was mich nächstes Jahr beschäftigt.",
+		"platzhalter": false,
+		"szene": "abschied",
+		"wunsch": "Animation wie ich aufstehe und meine Tasche nehme, Bildschirm wird Schwarz (Ausblende)",
+		"umgesetzt": "Animation wie ich aufstehe und meine Tasche nehme, Bildschirm wird Schwarz (Ausblende)"
+	},
+	{
+		"id": "smxg8sf34",
+		"titel": "",
+		"text": "Du willst selbst stöbern? Dann schau dir jeden Monat einzeln an – oder fang nochmal von vorne an.",
+		"platzhalter": false,
+		"szene": "ende",
+		"wunsch": "zwei Links, einer rebelt Story Mode und einer zum Explorer Mode",
+		"umgesetzt": "zwei Links, einer rebelt Story Mode und einer zum Explorer Mode"
+	}
+]
