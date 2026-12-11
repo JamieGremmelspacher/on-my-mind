@@ -51,17 +51,9 @@
 	{
 		"id": "smxg67r32",
 		"titel": "my iPad",
-		"text": "My iPad shows the videos I watched.\n\nThe long ones probably mean more – I clicked on them on purpose, maybe on the train to uni or in bed on a Sunday. But the shorts say what the algorithm thinks I am.",
+		"text": "My iPad shows the long videos I watched on YouTube.\n\nThey probably mean the most – I clicked on them on purpose, maybe on the train to uni or in bed on a Sunday.",
 		"platzhalter": false,
 		"szene": "tablet",
-		"wunsch": ""
-	},
-	{
-		"id": "s-tablet-shorts",
-		"titel": "my iPad",
-		"text": "And these are the shorts and reels. Nobody searches for them, the feed picks them for me – so they say the most about who the algorithm thinks I am: couple comedy, mom life and cats. About 31,400 of them this year, a third more than the year before. Probably a lot of them in the five minutes that were supposed to be a short break.",
-		"platzhalter": false,
-		"szene": "tablet-shorts",
 		"wunsch": ""
 	},
 	{
@@ -79,14 +71,6 @@
 		"text": "This is the music that kept me company over the year – probably mostly through headphones, on the way somewhere.",
 		"platzhalter": false,
 		"szene": "ipod"
-	},
-	{
-		"id": "s-ipod-torte",
-		"titel": "",
-		"text": "And here, have a pie (chart).",
-		"platzhalter": false,
-		"szene": "ipod-torte",
-		"wunsch": ""
 	},
 	{
 		"id": "pause-s3",
